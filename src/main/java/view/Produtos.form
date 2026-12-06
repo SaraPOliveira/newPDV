@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="view.Produtos">
+  <grid id="27dc6" binding="pnlView" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="765" height="677"/>
+    </constraints>
+    <properties>
+      <background color="-1117449"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="f03f8" binding="pnlFooter" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="16" bottom="0" right="0"/>
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false">
+            <minimum-size width="-1" height="25"/>
+            <preferred-size width="-1" height="25"/>
+            <maximum-size width="-1" height="25"/>
+          </grid>
+        </constraints>
+        <properties>
+          <background color="-1117449"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="25157" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Segoe UI" size="12" style="2"/>
+              <foreground color="-11315356"/>
+              <text value="Sistema de Ponto de Vendas • Produtos"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="242d4" binding="pnlHeader" layout-manager="GridLayoutManager" row-count="2" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="15" left="0" bottom="10" right="0"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="true"/>
+        </constraints>
+        <properties>
+          <alignmentX value="0.5"/>
+          <background color="-15454910"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="15623" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="10" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-12644608"/>
+              <font name="Segoe UI Semibold" size="20" style="0"/>
+              <foreground color="-1"/>
+              <text value="Cadastro de Produtos"/>
+            </properties>
+          </component>
+          <component id="291e3" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <icon value="icons/legumes.png"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="acaf1" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="9" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-8486262"/>
+              <font name="Segoe UI Symbol" size="12" style="0"/>
+              <foreground color="-3880235"/>
+              <text value="Gerenciamento de produtos e estoque"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="335eb" binding="pnlBody" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="10" left="5" bottom="0" right="16"/>
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1117449"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <grid id="1b03e" binding="pnlConteiner" layout-manager="GridLayoutManager" row-count="2" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="10" bottom="0" right="10"/>
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1117449"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <grid id="29e9" binding="pnlProdutos" layout-manager="GridLayoutManager" row-count="12" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="16" bottom="16" right="16"/>
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="e652" class="javax.swing.JTextField" binding="txtPreco">
+                    <constraints>
+                      <grid row="6" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="30"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <margin top="2" left="9" bottom="2" right="6"/>
+                    </properties>
+                  </component>
+                  <component id="19732" class="javax.swing.JTextField" binding="txtCusto">
+                    <constraints>
+                      <grid row="8" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="30"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <margin top="2" left="9" bottom="2" right="6"/>
+                    </properties>
+                  </component>
+                  <component id="945f2" class="javax.swing.JComboBox" binding="cboCategoria">
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="33"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <model/>
+                    </properties>
+                  </component>
+                  <component id="34f05" class="javax.swing.JTextField" binding="txtNome">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="30"/>
+                      </grid>
+                    </constraints>
+                    <properties/>
+                  </component>
+                  <component id="dba92" class="javax.swing.JLabel" binding="categoria">
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Categoria"/>
+                    </properties>
+                  </component>
+                  <component id="5b400" class="javax.swing.JLabel" binding="preco">
+                    <constraints>
+                      <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Preço (R$)"/>
+                    </properties>
+                  </component>
+                  <component id="2f815" class="javax.swing.JTextField" binding="txtQuantidade">
+                    <constraints>
+                      <grid row="6" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="30"/>
+                      </grid>
+                    </constraints>
+                    <properties/>
+                  </component>
+                  <component id="3812b" class="javax.swing.JTextField" binding="txtEstoque">
+                    <constraints>
+                      <grid row="8" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="30"/>
+                      </grid>
+                    </constraints>
+                    <properties/>
+                  </component>
+                  <component id="60028" class="javax.swing.JLabel" binding="quantidade">
+                    <constraints>
+                      <grid row="5" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Quantidade"/>
+                    </properties>
+                  </component>
+                  <component id="6a3da" class="javax.swing.JButton" binding="btnAdicionar">
+                    <constraints>
+                      <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="7" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="90" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14535606"/>
+                      <borderPainted value="false"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-1445377"/>
+                      <icon value="icons/mais.png"/>
+                      <iconTextGap value="4"/>
+                      <margin top="0" left="0" bottom="0" right="0"/>
+                      <text value="Adicionar"/>
+                    </properties>
+                  </component>
+                  <component id="be9c5" class="javax.swing.JButton" binding="btnLimpar">
+                    <constraints>
+                      <grid row="11" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="7" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="90" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-1118482"/>
+                      <borderPainted value="false"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-15000285"/>
+                      <icon value="icons/borracha.png"/>
+                      <iconTextGap value="8"/>
+                      <margin top="0" left="0" bottom="0" right="0"/>
+                      <text value="Limpar"/>
+                    </properties>
+                  </component>
+                  <component id="865fa" class="javax.swing.JButton" binding="btnEditar">
+                    <constraints>
+                      <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="7" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="90" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-1117449"/>
+                      <borderPainted value="false"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-14933447"/>
+                      <icon value="icons/editar.png"/>
+                      <iconTextGap value="8"/>
+                      <margin top="0" left="0" bottom="0" right="0"/>
+                      <text value="Editar"/>
+                    </properties>
+                  </component>
+                  <component id="e7668" class="javax.swing.JButton" binding="btnBuscar">
+                    <constraints>
+                      <grid row="2" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="7" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="90" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14535606"/>
+                      <borderPainted value="false"/>
+                      <contentAreaFilled value="true"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-1445377"/>
+                      <icon value="icons/procurar.png"/>
+                      <iconTextGap value="8"/>
+                      <margin top="0" left="0" bottom="0" right="0"/>
+                      <text value="Buscar"/>
+                    </properties>
+                  </component>
+                  <component id="cce1" class="javax.swing.JButton" binding="btnSair">
+                    <constraints>
+                      <grid row="11" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="7" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="90" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-5963775"/>
+                      <borderPainted value="false"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-1445377"/>
+                      <horizontalTextPosition value="11"/>
+                      <margin top="0" left="0" bottom="0" right="0"/>
+                      <text value="Fechar"/>
+                      <verticalAlignment value="0"/>
+                      <verticalTextPosition value="0"/>
+                    </properties>
+                  </component>
+                  <component id="d0889" class="javax.swing.JLabel" binding="precoCusto">
+                    <constraints>
+                      <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Preço de custo (R$)"/>
+                    </properties>
+                  </component>
+                  <component id="72b45" class="javax.swing.JLabel" binding="estoqueMinimo">
+                    <constraints>
+                      <grid row="7" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Estoq. Mínimo"/>
+                    </properties>
+                  </component>
+                  <component id="351f0" class="javax.swing.JLabel" binding="nome">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                        <maximum-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-14933447"/>
+                      <font name="Segoe UI Semibold" size="14" style="1"/>
+                      <foreground color="-11315356"/>
+                      <text value="Nome do Produto"/>
+                    </properties>
+                  </component>
+                  <grid id="10138" binding="pnlBarras" layout-manager="GridLayoutManager" row-count="3" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="5" left="5" bottom="5" right="5"/>
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-1"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="e5fd8" class="javax.swing.JTextField" binding="txtID">
+                        <constraints>
+                          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="50" height="30"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <columns value="0"/>
+                          <editable value="false"/>
+                        </properties>
+                      </component>
+                      <component id="5c458" class="javax.swing.JButton" binding="btnBarras">
+                        <constraints>
+                          <grid row="0" column="2" row-span="3" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <background color="-1"/>
+                          <borderPainted value="false"/>
+                          <icon value="icons/scanner.png"/>
+                          <text value=""/>
+                        </properties>
+                      </component>
+                      <component id="231ba" class="javax.swing.JLabel" binding="ID">
+                        <constraints>
+                          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false">
+                            <preferred-size width="-1" height="20"/>
+                            <maximum-size width="-1" height="20"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-14933447"/>
+                          <font name="Segoe UI Semibold" size="14" style="1"/>
+                          <foreground color="-11315356"/>
+                          <text value="ID"/>
+                        </properties>
+                      </component>
+                      <component id="58f8c" class="javax.swing.JTextField" binding="txtCodigoBarras">
+                        <constraints>
+                          <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="30"/>
+                          </grid>
+                        </constraints>
+                        <properties/>
+                      </component>
+                      <component id="9a617" class="javax.swing.JLabel" binding="CodigoBarras">
+                        <constraints>
+                          <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false">
+                            <preferred-size width="-1" height="20"/>
+                            <maximum-size width="-1" height="20"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-14933447"/>
+                          <font name="Segoe UI Semibold" size="14" style="1"/>
+                          <foreground color="-11315356"/>
+                          <text value="Código de Barras"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <component id="a29ae" class="javax.swing.JLabel">
+                    <constraints>
+                      <grid row="10" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="1" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-1973791"/>
+                      <font name="Segoe UI" size="14" style="0"/>
+                      <foreground color="-3880235"/>
+                      <text value="—————————————————————————————————————————————"/>
+                    </properties>
+                  </component>
+                  <grid id="74c3e" binding="pnlFornecedor" layout-manager="GridLayoutManager" row-count="2" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="8" vgap="5">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="9" column="0" row-span="1" col-span="4" vsize-policy="3" hsize-policy="0" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-1"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="c2dd9" class="javax.swing.JTextField" binding="txtIDFornecedor">
+                        <constraints>
+                          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                            <preferred-size width="50" height="33"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <columns value="0"/>
+                          <editable value="false"/>
+                        </properties>
+                      </component>
+                      <component id="10332" class="javax.swing.JComboBox" binding="cboFornecedor">
+                        <constraints>
+                          <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="-1" height="33"/>
+                          </grid>
+                        </constraints>
+                        <properties/>
+                      </component>
+                      <component id="957a9" class="javax.swing.JLabel">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                            <preferred-size width="-1" height="20"/>
+                            <maximum-size width="-1" height="20"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-14933447"/>
+                          <font name="Segoe UI Semibold" size="14" style="1"/>
+                          <foreground color="-11315356"/>
+                          <text value="ID"/>
+                        </properties>
+                      </component>
+                      <component id="27709" class="javax.swing.JLabel">
+                        <constraints>
+                          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font name="Segoe UI Semibold" size="14" style="0"/>
+                          <foreground color="-11315356"/>
+                          <icon value="icons/fornecedor.png"/>
+                          <text value="Fornecedores"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
